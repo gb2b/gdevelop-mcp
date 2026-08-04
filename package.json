@@ -52,10 +52,10 @@
     "inspect": "pnpm dlx @modelcontextprotocol/inspector tsx src/index.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.0",
-    "@napi-rs/canvas": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "@napi-rs/canvas": "^1.0.3",
     "gdexporter": "^4.0.0-beta7",
-    "puppeteer": "^25.0.4",
+    "puppeteer": "^25.4.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
